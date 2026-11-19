@@ -1,26 +1,10 @@
-# -------------------------------------------------------------------
-# Site Settings
-# -------------------------------------------------------------------
 title: "Charlie 'Hydro' Nelson"
-description: "My professional portfolio and blog"
-url: "https://hydronelson.github.io" # Change to your actual GitHub URL
-baseurl: "" # Leave blank unless your site is in a subdirectory
+description: "Water treatment operator, state-certified cross-connection control specialist, and NCRWA Certified Backflow Tester combining drinking water operations with satellite remote sensing, hydraulic modeling, SCADA analytics, and HPC research."
+url: "https://hydronelson.github.io"
+baseurl: ""
 
-# -------------------------------------------------------------------
-# Theme Selection
-# -------------------------------------------------------------------
 theme: jekyll-theme-midnight
 
-# -------------------------------------------------------------------
-# Midnight Theme Specific Customization
-# -------------------------------------------------------------------
-# The Midnight theme automatically creates headers and navigation 
-# buttons based on your repository status. You can also track metrics:
-# google_analytics: "UA-00000000-1" # Replace with your tracking ID if you have one
-
-# -------------------------------------------------------------------
-# Plugins
-# -------------------------------------------------------------------
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
