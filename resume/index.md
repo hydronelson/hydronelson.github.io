@@ -71,7 +71,7 @@ Operator-led, data-forward projects. Repositories are being published to github.
 
 - Validated NASA GSFC Antarctic Snow Accumulation and Ice Discharge (ASAID) basal stress boundaries along the Ross Ice Shelf across 25+ years of multi-band Level-1 Landsat imagery acquired via USGS EarthExplorer and GloVis
 - Performed image-to-image georeferencing, georectification, and polynomial image warping in ENVI 4.7/5.0 using Ground Control Points (RMSE < 1.0) to align pre-2003 and modern GeoTIFF imagery
-- Used Python scripting to reduce a 236 MB continental coordinate dataset to a 6.4 MB WGS-84 vector layer (EVF) to isolate and document boundary deviations, resulting in a co-authored IEEE IGARSS 2016 conference paper
+- Used Python scripting to reduce a 236 MB continental coordinate dataset to a 6.4 MB WGS-84 vector layer (EVF) to isolate and document boundary deviations, resulting in a co-authored [IEEE IGARSS 2016 conference paper](https://doi.org/10.1109/IGARSS.2016.7730278)
 - Presented research at IEEE IGARSS 2016 and AGU 2015
 
 ### Research Assistant, Software Developer
