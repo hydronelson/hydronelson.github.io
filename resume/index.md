@@ -2,10 +2,6 @@
 title: "Charlie Nelson | Resume"
 ---
 
-<p align="center">
-  <img src="hydronelson-github-profile-photo.jpg" alt="Charlie Nelson" width="150">
-</p>
-
 <h1 align="center">Charlie Nelson</h1>
 
 <p align="center"><strong>Water Treatment Plant Operator | Backup ORC, Cross-Connection Control | Water Quality & Data Analysis</strong><br>

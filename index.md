@@ -3,6 +3,10 @@ layout: default
 title: Professional Portfolio
 ---
 
+<p align="center">
+  <img src="/hydronelson-github-profile-photo.jpg" alt="Charlie Nelson" width="150">
+</p>
+
 # Professional Portfolio
 ## Computer Science & Mathematics | KYSU 2016
 
